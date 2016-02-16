@@ -10,7 +10,34 @@ You will need a GitHub account. Please create one here : https://github.com/join
 
 ## Discussing features
 
-TBD
+Bug reports, feature demand, feature specifications and all collaboration on qWAT takes place first in qWAT issues : https://github.com/qwat/QWAT/issues . This is the starting place for all demands. If other modules are impacted ( QGIS core, data model, plugins), then additional tickets in respective projects are created.
+
+Read below advices on how to contribute.
+
+I found a bug in qWAT, what do I do ?
+- Create a new issue here : https://github.com/qwat/QWAT/issues
+- Be sure to include all relevant information to reproduce the bug : minimal steps to follow, sample data
+- Be clear and concise
+- Tag your issue as "Bug"
+- Keep an eye on the following discussion to give additional informations if needed
+
+I found a bug in the data model, what do I do ?
+- Open a new issue here as well : https://github.com/qwat/QWAT/issues
+- If you are 100% sure that it is a data model bug : 
+  - tag your issue as "Data model"
+  - open a new issue here : https://github.com/qwat/qwat-data-model/issues
+  - reference this new issue in the QWAT issue originally created
+- If unsure, help developers to qualify the bug
+
+I want a new feature in qWAT, what do I do ?
+- Open a new issue here : https://github.com/qwat/QWAT/issues
+- Describe carefully the feature with details, include images and mockups if needed
+- Tag the issue as "Enhancement"
+- Consider funding the development
+
+I want to collaborate on feature specs, what do I do ?
+- Check the existing issues here : https://github.com/qwat/QWAT/issues?q=is%3Aissue+is%3Aopen+label%3AEnhancement
+- Add comments to the discussion
 
 ## Data model changes
 
