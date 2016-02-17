@@ -17,6 +17,5 @@
 
 - See the global [[Glossary]]
 
-- define terms
 
 
