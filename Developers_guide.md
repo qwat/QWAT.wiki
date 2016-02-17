@@ -114,11 +114,23 @@ DROP SCHEMA usr_cityservices;
 
 ## Developing the core data model
 
+To keep a controlled process over versioning, we have the following system : 
+* The SQL files corresponding to the creation of the core data model
+* SQL files corresponding to the modifications from version X to version X+1 ( "diff SQL" )
 
-- process for data model modifications
-  - model deltas
-  - tests
-- conventions for adding specific fields
+Diff files are located in the repository in the "upgrade" directory. Their name has this convention : 
+* `diff_fromversion_toversion.sql` e.g. `diff_v1.0_v1.1.sql`
+
+Deploying a model for a specific version and applying the diff files successively to reach another version should lead to the exact same model as deploying this latter version. The qWAT project will have tools to test for this compliance.
+
+It is advised to write the diff files at the same time as the model modification, but this is not mandatory. Diff files *must* be complete and uptodate when a new model version is released.
+Before releasing a new model version, the diff files should therefore be analyzed and completed. Some code can also be refactored to simplify the diff files ( e.g. multiple modification to the same field between two version)
+
+As a consequence, when developing the core data model, you should : 
+* Put your modifications to the core model SQL files
+* Add your modifications to the correct diff file.
+
+Your pull request should be complete with these elements, or you have to be ready to review the diff SQL files before the release to ensure that the diff are uptodate.
 
 ## Developing a QGIS project
 
