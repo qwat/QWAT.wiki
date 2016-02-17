@@ -8,3 +8,4 @@ Please look into the guide corresponding to your profile :
 - [[The contributor's guide|Contributors_guide]] : How to contribute to qWAT and collaborate with developers
 - [[The developer's guide|Developers_guide]] : How to develop qWAT, add custom model fields, etc
 
+There is also a [[Frequently Asked Questions (FAQ)|qwat_FAQ]] page.
