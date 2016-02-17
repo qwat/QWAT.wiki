@@ -10,4 +10,6 @@ Please look into the guide corresponding to your profile :
 
 There is also a [[Frequently Asked Questions (FAQ)|qwat_FAQ]] page.
 
-And you will find a [[Glossary]] if some terms sounds obscure to you.
+And you will find a [[Glossary]] if some terms sound obscure to you.
+
+For non-native english speakers, [[translation of recurrent terms|qwat_Translation]] are available.
