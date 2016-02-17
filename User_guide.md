@@ -15,6 +15,8 @@
 
 ## Glossary
 
+- See the global [[Glossary]]
+
 - define terms
 
 
