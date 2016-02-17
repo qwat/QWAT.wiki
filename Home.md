@@ -9,3 +9,5 @@ Please look into the guide corresponding to your profile :
 - [[The developer's guide|Developers_guide]] : How to develop qWAT, add custom model fields, etc
 
 There is also a [[Frequently Asked Questions (FAQ)|qwat_FAQ]] page.
+
+And you will find a [[Glossary]] if some terms sounds obscure to you.
