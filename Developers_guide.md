@@ -45,7 +45,7 @@ The release process for qWAT is the following :
 - He announces the estimated release date in advance ( at least 1 week)
 - Issues are re-triaged and the date can be moved according to how the work progresses
 - CHANGES.md is checked to be sure that it contains a description of changes for this version
-- When ready (all due tickets closed), the *release manager* tags the project(s) to release (data model, qWAT project) with the new version
+- When ready (all due tickets closed), the *release manager* add version metadata to the project and tags the project(s) to release (data model, qWAT project) with the new version, 
 - The *release manager* announces the new version ( mailing lists, IRC, twitter…)
 
 ## Customizing the data model
@@ -115,6 +115,17 @@ ALTER TABLE usr_cityservices.hydrant_paint DROP CONSTRAINT hydrant_fk;
 DROP TABLE usr_cityservices.hydrant_paint;
 DROP SCHEMA usr_cityservices;
 ```
+### Versioning your extensions
+
+It is advised to make versions for your qWAT extension to the core data model, in the same way the core data model is versioned.
+
+You can insert your extension version in th `qwat_sys.versions` table. e.g. : 
+
+```sql
+INSERT into qwat_sys.versions (module, version) values ('model.usr_pully', '1.0.0');
+```
+
+This way, you can also create SQL deltas between your model version, just like it is done for the core data model.
 
 ## Developing the core data model
 
