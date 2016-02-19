@@ -33,6 +33,10 @@ New releases for qWAT are published on a regular basis, but non-fixed frequency.
 
 Version numbers follow as much as possible the [semantic versioning approach](http://semver.org)
 
+You can find the installed version number in the data model, in the `qwat_sys.versions` table : 
+
+- model.core : model version
+
 ### Release process
 
 The release process for qWAT is the following : 
