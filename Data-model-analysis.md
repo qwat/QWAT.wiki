@@ -32,3 +32,31 @@ SELECT parnsp.nspname AS par_schemaname
 ```
 
 it shows that only qwat_vl.value_list_base is used as a parent table of **37** children
+
+## Network elements
+
+It appears that there is no true inheritance for network elements. 
+There are just id shared between tables.
+
+Although the comment on network_element table says that it inherits from node, there's not foreign key 
+for that, which seems dangerous for model integrity.
+
+Furthermore since all is handled by nested triggers it's very difficult to debug and follow what happen in database.
+
+Example of all statements triggered when we try to insert a new valve in the model (from qgis): 
+
+```
+└── insert into vw_element_valve
+    └── trigger ft_element_valve_insert
+        ├── insert into vw_node_element
+        │   └── trigger ft_node_element_insert
+        │       ├── insert into network_element
+        │       └── fn_node_create
+        │           └── insert into node
+        └── insert into valve
+            └── trigger ft_value_node_set_type
+                └── fn_node_set_type
+                    ├── delete from node
+                    └── update node
+```
+
