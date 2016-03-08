@@ -1,23 +1,22 @@
-# Database description 
+## Datamodel introspection 
 
-## schema qwat_dr: 
+### schema qwat_dr: 
 
-![qwat_dr](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_dr.svg)
+![qwat_dr](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_dr.png)
 
-## schema qwat_od 
+### schema qwat_od 
 
-![qwat_od](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_od.svg)
+![qwat_od](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_od.png)
 
-## schema qwat_vl 
+### schema qwat_vl 
 
-![qwat_vl](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_vl.svg)
+![qwat_vl](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_vl.png)
 
-## schema qwat_sys
+### schema qwat_sys
 
-![qwat_sys](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_sys.svg)
+![qwat_sys](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_sys.png)
 
-Because the tool used to generate the previous diagrams (dbvisualizer) cannot represent inherited relationships we have to find them out by ourselves.
-Here is how to find them with sql : 
+Because the tool used to generate the previous diagrams (postgresql_autodoc) cannot represent inherited relationships Here is how to find them in sql : 
 
 ```sql
 SELECT parnsp.nspname AS par_schemaname
@@ -33,7 +32,7 @@ SELECT parnsp.nspname AS par_schemaname
 
 it shows that only qwat_vl.value_list_base is used as a parent table of **37** children
 
-## Network elements
+### Network elements
 
 It appears that there is no true inheritance for network elements. 
 There are just id shared between tables.
