@@ -1,14 +1,14 @@
-## Datamodel introspection 
+## Datamodel introspection
 
-### schema qwat_dr: 
+### schema qwat_dr:
 
 ![qwat_dr](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_dr.png)
 
-### schema qwat_od 
+### schema qwat_od
 
 ![qwat_od](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_od.png)
 
-### schema qwat_vl 
+### schema qwat_vl
 
 ![qwat_vl](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_vl.png)
 
@@ -16,7 +16,7 @@
 
 ![qwat_sys](https://rawgit.com/qwat/qwat-data-model/master/diagram/qwat_sys.png)
 
-Because the tool used to generate the previous diagrams (postgresql_autodoc) cannot represent inherited relationships Here is how to find them in sql : 
+Because the tool used to generate the previous diagrams (postgresql_autodoc) cannot represent inherited relationships Here is how to find them in sql :
 
 ```sql
 SELECT parnsp.nspname AS par_schemaname
@@ -34,17 +34,21 @@ it shows that only qwat_vl.value_list_base is used as a parent table of **37** c
 
 ### Network elements
 
-It appears that there is no true inheritance for network elements. 
+It appears that there is no true inheritance for network elements.
 There are just id shared between tables.
 
-Although the comment on **network_element** table says that it inherits from **node**, there's not foreign key 
-between them, which seems dangerous for model integrity. 
+Although the comment on **network_element** table says that it inherits from **node**, there's not foreign key
+between them, which seems dangerous for model integrity.
 
-Integrity seems to be delegated to triggers that does not prevent against modifications on single tables.
+Integrity seems to be delegated to triggers that does not prevent against modifications on some tables.
 
-Furthermore since all is handled by nested triggers it's very difficult to debug and follow what happen in database.
+For example nothing prevents us to delete a node which is however described as a pivotal table (having geometry field) for all network elements. The simple next statement will lead into orphan elements:
 
-Example of the call graph triggered when we try to insert a new valve (from qgis): 
+    delete from qwat_od.node where id = 116
+
+Furthermore since all is handled by nested triggers it's very difficult to debug and follow what happens in database.
+
+Example of the call graph triggered when we try to insert a new valve (from qgis):
 
 ```
 └── insert into vw_element_valve
@@ -64,9 +68,9 @@ Example of the call graph triggered when we try to insert a new valve (from qgis
 
 ## Triggers
 
-triggers are used to propagate object creation in the database 
+triggers are used to propagate object creation in the database
 
-## Code organisation 
+## Code organisation
 
 - lack of licence file and contributors list: fixed in [#dc3d26](https://github.com/qwat/QWAT/commit/dc3d26)
     - still needs licence for sql code (but most of it is generated in python)
@@ -79,7 +83,7 @@ triggers are used to propagate object creation in the database
 
 Python code mostly doesn't respect python guide style : https://www.python.org/dev/peps/pep-0008/
 
-How to to check pep8 on all python files : 
+How to to check pep8 on all python files :
 
   ```find . -name "*.py" | xargs pep8 --exclude=E501```
 
