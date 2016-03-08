@@ -71,7 +71,7 @@ Note: There are 68 triggers in the *qwat_od* schema mainly used to propagate obj
 ## Code organisation
 
 - lack of licence file and contributors list: fixed in [#dc3d26](https://github.com/qwat/QWAT/commit/dc3d26)
-    - still needs a licence for every sql files
+    - still needs a licence for sql code (although a part of it is generated in python)
 - fme scripts stands in the repository and seems to be hardcoded to a specific use-case (migration from topobase 2): moved to a specific repo see [#71](../../issues/71)
 
 ## Maintenance scripts
