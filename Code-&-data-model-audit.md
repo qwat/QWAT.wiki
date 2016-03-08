@@ -31,6 +31,7 @@ SELECT parnsp.nspname AS par_schemaname
 ```
 
 it shows that only qwat_vl.value_list_base is used as a parent table of **37** children
+in the qwat_vl schema.
 
 ### Network elements
 
@@ -65,15 +66,38 @@ Example of the call graph triggered when we try to insert a new valve (from qgis
                     └── update node
 ```
 
-
-## Triggers
-
-triggers are used to propagate object creation in the database
+Note: There are 68 triggers in the *qwat_od* schema mainly used to propagate object creation, updating and deleting.
 
 ## Code organisation
 
 - lack of licence file and contributors list: fixed in [#dc3d26](https://github.com/qwat/QWAT/commit/dc3d26)
-    - still needs licence for sql code (but most of it is generated in python)
+    - still needs a licence for every sql files
+- fme scripts stands in the repository and seems to be hardcoded to a specific use-case (migration from topobase 2): moved to a specific repo see [#71](../../issues/71)
+
+## Maintenance scripts
+
+Bash scripts are used to
+
+    - initialize the database model
+    - make migrations
+    - insert some views, triggers and functions
+
+- These tools makes qwat's administration specific mostly to unix users
+
+suggestion: using a mix of yaml/ini files with a python script should be by far more flexible and cross-platform.
+see [#86](../../../qwat-data-model/issues/86)
+
+- In the init_script.sh (https://github.com/qwat/qwat-data-model/blob/a54cea3ce60d0d811f7ac74100cbc53cc887fac9/init_qwat.sh), `~/.pg_service.conf` or `PGSERVICEFILE` environnement variable should not be mandatory, only optional and we should pass database connection directly as parameters to the script.
+
+- In `insert_views.sh` the sql code is injected and generated with python scripts which prints some sql lines, jump to Python section to see what's under the hood. Example line:
+
+        psql -v ON_ERROR_STOP=1 -c "$(./ordinary_data/views/inheritance/od_installation_inheritance.py ${PGSERVICE})"
+
+- cascading calls to sh scripts should be avoided, which will make code easier to maintain and test.
+    Nested calls example : init_qwat.sh -> insert_views.sh -> python scripts.
+
+suggestion: all the sql files should be called from one script and all generated sql code from one other script, no more.
+
 
 ## Documentation
 
@@ -81,10 +105,18 @@ triggers are used to propagate object creation in the database
 
 ## Python code
 
-Python code mostly doesn't respect python guide style : https://www.python.org/dev/peps/pep-0008/
+- The python code does not conform to python style guide : https://www.python.org/dev/peps/pep-0008/
 
-How to to check pep8 on all python files :
+    How to to check pep8 on all python files :
 
-  ```find . -name "*.py" | xargs pep8 --exclude=E501```
+    ```find . -name "*.py" | xargs pep8 --exclude=E501```
 
-That was fixed partially with *autopep8* in [#4beee5](https://github.com/qwat/QWAT/commit/4beee5)
+    This was fixed partially with *autopep8* in [#4beee5](https://github.com/qwat/QWAT/commit/4beee5)
+
+- The python code is not documented.
+
+- Example of script printing sql code : `data-model/metaproject/postgresql/pg_inheritance_view/pg_inheritance_view.py` is used to create triggers that simulates inheritance between abstract types and concrete types (node->network_element->elements), sql code is constructed with string concatenation at every levels. The readability is really impacted and performance too (https://wiki.python.org/moin/PythonSpeed/PerformanceTips#String_Concatenation)
+
+    *Suggestion*: using string formatting or a modern templating engine like jinja2, this should simplify code generation and will be easier for everyone who wants to contribute.
+
+
