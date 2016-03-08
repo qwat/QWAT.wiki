@@ -37,12 +37,14 @@ it shows that only qwat_vl.value_list_base is used as a parent table of **37** c
 It appears that there is no true inheritance for network elements. 
 There are just id shared between tables.
 
-Although the comment on network_element table says that it inherits from node, there's not foreign key 
-for that, which seems dangerous for model integrity.
+Although the comment on **network_element** table says that it inherits from **node**, there's not foreign key 
+between them, which seems dangerous for model integrity. 
+
+Integrity seems to be delegated to triggers that does not prevent against modifications on single tables.
 
 Furthermore since all is handled by nested triggers it's very difficult to debug and follow what happen in database.
 
-Example of all statements triggered when we try to insert a new valve in the model (from qgis): 
+Example of the call graph triggered when we try to insert a new valve (from qgis): 
 
 ```
 └── insert into vw_element_valve
@@ -59,3 +61,26 @@ Example of all statements triggered when we try to insert a new valve in the mod
                     └── update node
 ```
 
+
+## Triggers
+
+triggers are used to propagate object creation in the database 
+
+## Code organisation 
+
+- lack of licence file and contributors list: fixed in [#dc3d26](https://github.com/qwat/QWAT/commit/dc3d26)
+    - still needs licence for sql code (but most of it is generated in python)
+
+## Documentation
+
+- no documentation system: added sphinx documentation coupled with readthedoc for hosting : see [#26](../../issues/26)
+
+## Python code
+
+Python code mostly doesn't respect python guide style : https://www.python.org/dev/peps/pep-0008/
+
+How to to check pep8 on all python files : 
+
+  ```find . -name "*.py" | xargs pep8 --exclude=E501```
+
+That was fixed partially with *autopep8* in [#4beee5](https://github.com/qwat/QWAT/commit/4beee5)
