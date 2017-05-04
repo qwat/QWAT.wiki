@@ -1,8 +1,33 @@
+This page shows changes since last general meeting (every 4 months). 
+
+# Roadmap 
 
 
-# Change log : 
 
-> Note: raw lists can be queried in github queries using the the following links:
+
+## Versions released:
+
+### 1.2.6 fix history audited views
+fixes audit triggers that were not affected to all necessary views
+
+### 1.2.5 Historization
+Add scale field to qwat_od.printmap
+Cascade on delete for referenced objects (subscribers, meters)
+Fix qwat_od.part inheritance foreign key
+3nids released this on 27 Mar 
+
+### 1.2.2 New history audit system
+@haubourg haubourg released this on 27 Mar 
+New history audit system. That evolution allows to use qgis plugin "pg_history_audit_viewer" to be able to search and restore old versions of features.
+For this, native history audit functions were fixed and extended to be able to audit views (most qwat edits are made through views)
+
+
+
+# Detailed Change log : 
+
+
+
+>  Note: Only the more significant issues are listed here.  Raw lists can be queried in github queries using the the following links:
 
 > [Raw list of closed issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20)
 
@@ -13,7 +38,7 @@
 > [Raw list of created issues in Data Model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
 
 
-## Closed Feature requests
+## Closed Feature requests [13]
 
 > Project Management proposal - use Huboard 
 
@@ -41,9 +66,10 @@ work funded by QWAT and implemented by Martin Dobias (here)[https://github.com/q
 > [QGIS] :  python init script does not seem to be loaded when switching row in attribute table #180 
 Not replicated
 
-> [QGIS]: CAD DWG/DXF import and editing #127
+> [QGIS]: CAD DWG/DXF import and editing #127 
 
-## Created feature requests 
+
+## New feature requests [4]
 
 > [DBModel] Add material on installation parts  (accepted)
 
@@ -54,7 +80,7 @@ Not replicated
 > [DBModel] Mutualise value lists for better interoperability #177
 
 
-## Closed issues:
+## Closed issues [4]
 
 Most meaningful issues:
 
@@ -68,7 +94,7 @@ Most meaningful issues:
 
 
 
-## Newly created issues
+## Newly created issues [4]
 
 > [DBModel]: Add material on installation parts (accepted) #170
 
