@@ -18,19 +18,34 @@ Meaningful issues:
 
 > fix part inheritance [#163](https://github.com/qwat/qwat-data-model/pull/163)
 
-> add an empty DDL dump to data-sample #178 
-
 > Deleting data use case issues #174 
 
 > qwat data sample backup contains unreferenced installation part type 1 #171 
+
+
+## Closed Feature requests
 
 > Outsource Delta test and upgrade module #166 
 
 > Project Management proposal - use Huboard 
 
+> add an empty DDL dump to data-sample #178 
 
+> Windows installer #123 & refactor init script #86
 
-## Created issues
+> Unit tests for data model #118 
+
+> GUI for history of changes and revert actions #117 
+
+> Add SQL methods to revert changes ( undo history feature) #116 
+
+> Default sets of values for attributes #92  
+
+> Cleanup update scripts #144
+
+> printmap add scale field #156
+
+## Newly created issues
 [Raw list of created issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
 
 And
@@ -43,15 +58,8 @@ And
 
 > Add status for pipes ? #184
 
-> Windows installer #123
 
-> Unit tests for data model #118 
 
-> GUI for history of changes and revert actions #117 
-
-> Add SQL methods to revert changes ( undo history feature) #116 
-
-> Default sets of values for attributes #92  
 
 
 # QGIS Issues and Feature requests
