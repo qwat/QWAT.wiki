@@ -79,6 +79,7 @@ Not replicated
 
 > [DBModel] Mutualise value lists for better interoperability #177
 
+> [DBModel] Add network routing functions #171
 
 ## Closed issues [4]
 
