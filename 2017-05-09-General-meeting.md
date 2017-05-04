@@ -51,11 +51,24 @@ Most meaningful issues:
 
 ## Newly created issues
 
+> Move selection to the top QGIS 2.18.X (tracking on QGIS) #187
+
+> Bugs when use the widget "reference value" with the 2 or more filters and the active option "Chain filters" # 186
+
+> Add material on installation parts (accepted) #170
+
+> Add status for pipes (rejected) #184
+
+
 ## Created feature requests (Enhancement tag)
 
 > Add material on installation parts  
 
 > Add status for pipes ? #184
+
+> add a way to store links to pictures ? #182 
+
+> Mutualise value lists for better interoperability #177
 
 
 ## QGIS upstream related Issues and Feature requests
@@ -65,3 +78,6 @@ Most meaningful issues:
 > QGIS Node editing tool as freehand tool ( aka "click-click") 
 
 > python init script does not seem to be loaded when switching row in attribute table #180 
+
+
+
