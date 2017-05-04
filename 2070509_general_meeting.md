@@ -6,19 +6,19 @@
 [Raw list of closed issues](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20) 
 
 Meaningful issues:
-* Qwat project upgrade to v 1.2.x and new data sample dataset #175 
+> Qwat project upgrade to v 1.2.x and new data sample dataset #175 
 
-* python init script does not seem to be loaded when switching row in attribute table #180 
+> python init script does not seem to be loaded when switching row in attribute table #180 
 
-* pipe table is not audited #179 
+> pipe table is not audited #179 
 
-* add an empty DDL dump to data-sample #178 
+> add an empty DDL dump to data-sample #178 
 
-* Deleting data use case issues #174 
+> Deleting data use case issues #174 
 
-* qwat data sample backup contains unreferenced installation part type 1 #171 
+> qwat data sample backup contains unreferenced installation part type 1 #171 
 
-* Outsource Delta test and upgrade module #166 Project Management proposal - use Huboard 
+> Outsource Delta test and upgrade module #166 Project Management proposal - use Huboard 
 
 
 
@@ -31,23 +31,23 @@ And
 
 ## Created feature requests (Enhancement tag)
 
-* Add material on installation parts  
+> Add material on installation parts  
 
-* Add status for pipes ? #184
+> Add status for pipes ? #184
 
-* Windows installer #123
+> Windows installer #123
 
-* Unit tests for data model #118 
+> Unit tests for data model #118 
 
-* GUI for history of changes and revert actions #117 
+> GUI for history of changes and revert actions #117 
 
-* Add SQL methods to revert changes ( undo history feature) #116 
+> Add SQL methods to revert changes ( undo history feature) #116 
 
-* Default sets of values for attributes #92  
+> Default sets of values for attributes #92  
 
 
 # QGIS Issues and Feature requests
 
-* CAD DWG/DXF import and editing #127
+> CAD DWG/DXF import and editing #127
 
-* QGIS Node editing tool as freehand tool ( aka "click-click") 
+> QGIS Node editing tool as freehand tool ( aka "click-click") 
