@@ -27,7 +27,7 @@ For this, native history audit functions were fixed and extended to be able to a
 
 
 
->  Note: Only the more significant issues are listed here.  Raw lists can be queried in github queries using the the following links:
+_Note: Only the more significant issues are listed here.  Raw lists can be queried in github queries using the the following links:_
 
 > [Raw list of closed issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20)
 
