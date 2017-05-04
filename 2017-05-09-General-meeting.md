@@ -2,17 +2,21 @@
 
 # Change log : 
 
+> Note: raw lists can be queried in github queries using the the following links:
+
+> [Raw list of closed issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20)
+
+> [Raw list of closed issues in qwat data model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20) 
+
+> [Raw list of created issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
+
+> [Raw list of created issues in Data Model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
+
+
 ## Closed issues:
-[Raw list of closed issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20) 
-
-AND 
-
-[Raw list of closed issues in qwat data model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20closed%3A%222017-03-15%20..%202017-05-08%22%20) 
 
 
-Meaningful issues:
-
-> Qwat project upgrade to v 1.2.x and new data sample dataset #175 
+Most meaningful issues:
 
 > pipe table is not audited #179 
 
@@ -46,11 +50,6 @@ Meaningful issues:
 > printmap add scale field #156
 
 ## Newly created issues
-[Raw list of created issues in QWAT](https://github.com/qwat/QWAT/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
-
-And
-
-[Raw list of created issues in Data Model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
 
 ## Created feature requests (Enhancement tag)
 
@@ -59,10 +58,7 @@ And
 > Add status for pipes ? #184
 
 
-
-
-
-# QGIS Issues and Feature requests
+## QGIS upstream related Issues and Feature requests
 
 > CAD DWG/DXF import and editing #127
 
