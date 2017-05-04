@@ -13,9 +13,27 @@
 > [Raw list of created issues in Data Model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
 
 
-## QGIS upstream related Issues and Feature requests
+## Closed Feature requests
 
-### Closed issues
+> Project Management proposal - use Huboard 
+
+> [Infrastructure] Outsource Delta test and upgrade module #166 
+
+> [Infrastructure] Cleanup update scripts #144
+
+> [Infrastructure] add an empty DDL dump to data-sample #178 
+
+> [Infrastructure] Windows installer #123 & refactor init script #86
+
+> [Infrastructure] Unit tests for data model #118 
+
+> [DBModel] Add SQL methods to revert changes ( undo history feature) #116 
+
+> [DBModel] Default sets of values for attributes #92  
+
+> [DBModel] printmap add scale field #156
+
+> [QWATDesktopClient] GUI for history of changes and revert actions #117 
 
 > [QGIS] : Node editing tool as freehand tool ( aka "click-click") 
 work funded by QWAT and implemented by Martin Dobias (here)[https://github.com/qgis/QGIS/commit/e73a52bb3547d7d331f12b967dc99123ccbf28a7]
@@ -25,19 +43,7 @@ Not replicated
 
 > [QGIS]: CAD DWG/DXF import and editing #127
 
-
-## Newly created issues
-
-> [DBModel]: Add material on installation parts (accepted) #170
-
-> [DBModel] Add status for pipes (rejected) #184
-
-> [QGIS]: Move selection to the top QGIS 2.18.X (tracking on QGIS) #187
-
-> [QGIS]: Bugs when use the widget "reference value" with the 2 or more filters and the active option "Chain filters" # 186
-
-
-## Created feature requests (Enhancement tag)
+## Created feature requests 
 
 > [DBModel] Add material on installation parts  (accepted)
 
@@ -61,27 +67,15 @@ Most meaningful issues:
 > [DBModel] qwat data sample backup contains unreferenced installation part type 1 #171 
 
 
-## Closed Feature requests
 
-> Project Management proposal - use Huboard 
+## Newly created issues
 
-> [Infrastructure] Outsource Delta test and upgrade module #166 
+> [DBModel]: Add material on installation parts (accepted) #170
 
-> [Infrastructure] Cleanup update scripts #144
+> [DBModel] Add status for pipes (rejected) #184
 
-> [Infrastructure] add an empty DDL dump to data-sample #178 
+> [QGIS]: Move selection to the top QGIS 2.18.X (tracking on QGIS) #187
 
-> [Infrastructure] Windows installer #123 & refactor init script #86
-
-> [Infrastructure] Unit tests for data model #118 
-
-> [DBModel] Add SQL methods to revert changes ( undo history feature) #116 
-
-> [DBModel] Default sets of values for attributes #92  
-
-> [DBModel] printmap add scale field #156
-
-> [QWATDesktopClient] GUI for history of changes and revert actions #117 
-
+> [QGIS]: Bugs when use the widget "reference value" with the 2 or more filters and the active option "Chain filters" # 186
 
 
