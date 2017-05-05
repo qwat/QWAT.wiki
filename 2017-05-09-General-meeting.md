@@ -38,11 +38,9 @@ _Note: Only the more significant issues are listed here.  Raw lists can be queri
 > [Raw list of created issues in Data Model](https://github.com/qwat/qwat-data-model/issues?utf8=%E2%9C%93&q=in%3Abody%20created%3A%222017-03-15%20..%202017-05-08%22%20)
 
 
-## Closed Feature requests [13]
+## Closed Feature requests [12]
 
 > Project Management proposal - use Huboard 
-
-> [Infrastructure] Outsource Delta test and upgrade module #166 
 
 > [Infrastructure] Cleanup update scripts #144
 
